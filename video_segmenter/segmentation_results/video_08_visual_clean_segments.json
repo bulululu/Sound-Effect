@@ -1,0 +1,140 @@
+{
+  "video": "videos_raw/video_08.mp4",
+  "fps": 30.0,
+  "total_frames": 511,
+  "duration_sec": 17.033,
+  "num_segments": 8,
+  "sum_segment_durations": 17.033,
+  "boundary_sources": {
+    "pyscenedetect": [
+      0.0,
+      5.567,
+      5.567,
+      6.167,
+      6.167,
+      10.033,
+      10.033,
+      12.133,
+      12.133,
+      15.067,
+      15.067,
+      17.033
+    ],
+    "pyscenedetect_secondary": [
+      0.0,
+      5.567,
+      5.567,
+      6.2,
+      6.2,
+      6.867,
+      6.867,
+      8.2,
+      8.2,
+      10.033,
+      10.033,
+      12.133,
+      12.133,
+      15.033,
+      15.033,
+      15.333,
+      15.333,
+      17.033
+    ],
+    "ffmpeg_scene": [
+      10.033,
+      12.133
+    ],
+    "opencv_diff": [
+      5.667,
+      10.033,
+      12.133,
+      14.8
+    ],
+    "transition_hint": []
+  },
+  "accepted_boundaries": [
+    0.0,
+    5.567,
+    6.167,
+    6.867,
+    8.2,
+    10.033,
+    12.133,
+    15.067,
+    17.033
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start_time": 0.0,
+      "end_time": 5.567,
+      "duration": 5.567,
+      "start_frame": 0,
+      "end_frame": 167,
+      "label": "visual_scene"
+    },
+    {
+      "id": 2,
+      "start_time": 5.567,
+      "end_time": 6.167,
+      "duration": 0.6,
+      "start_frame": 167,
+      "end_frame": 185,
+      "label": "transition"
+    },
+    {
+      "id": 3,
+      "start_time": 6.167,
+      "end_time": 6.867,
+      "duration": 0.7,
+      "start_frame": 185,
+      "end_frame": 206,
+      "label": "visual_scene"
+    },
+    {
+      "id": 4,
+      "start_time": 6.867,
+      "end_time": 8.2,
+      "duration": 1.333,
+      "start_frame": 206,
+      "end_frame": 246,
+      "label": "visual_scene"
+    },
+    {
+      "id": 5,
+      "start_time": 8.2,
+      "end_time": 10.033,
+      "duration": 1.833,
+      "start_frame": 246,
+      "end_frame": 301,
+      "label": "visual_scene"
+    },
+    {
+      "id": 6,
+      "start_time": 10.033,
+      "end_time": 12.133,
+      "duration": 2.1,
+      "start_frame": 301,
+      "end_frame": 364,
+      "label": "visual_scene"
+    },
+    {
+      "id": 7,
+      "start_time": 12.133,
+      "end_time": 15.067,
+      "duration": 2.933,
+      "start_frame": 364,
+      "end_frame": 452,
+      "label": "visual_scene"
+    },
+    {
+      "id": 8,
+      "start_time": 15.067,
+      "end_time": 17.033,
+      "duration": 1.967,
+      "start_frame": 452,
+      "end_frame": 511,
+      "label": "visual_scene"
+    }
+  ]
+}

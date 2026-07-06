@@ -1,0 +1,4 @@
+openai
+requests
+
+# Install ffmpeg separately, for example: brew install ffmpeg

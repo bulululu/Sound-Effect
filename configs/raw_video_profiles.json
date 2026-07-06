@@ -1,0 +1,17 @@
+{
+  "video_02.mp4": {
+    "content_type": "talking_head_ad",
+    "primary_track": "audio",
+    "notes": "Long Korean talking-head ad with proof inserts. Needs transcript-aware editing before aggressive cuts."
+  },
+  "video_17.mp4": {
+    "content_type": "talking_head_ad",
+    "primary_track": "audio",
+    "notes": "Talking-head/demo ad. Punch-ins should serve speech emphasis and sentence boundaries."
+  },
+  "video_20.mp4": {
+    "content_type": "brand_ad",
+    "primary_track": "visual",
+    "notes": "Honda brand ad. Visual product/story rhythm should lead; audio supports motion and brand feel."
+  }
+}

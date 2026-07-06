@@ -1,0 +1,7 @@
+torch
+torchaudio
+einops
+huggingface_hub
+stable-audio-tools
+# 可选：如果你想使用更简单的 stable-audio-3 库
+# stable-audio-3

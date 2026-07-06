@@ -1,0 +1,49 @@
+{
+  "video": "videos_raw/video_16.mp4",
+  "fps": 30.0,
+  "total_frames": 300,
+  "duration_sec": 10.0,
+  "num_segments": 2,
+  "sum_segment_durations": 10.0,
+  "boundary_sources": {
+    "pyscenedetect": [],
+    "pyscenedetect_secondary": [
+      0.0,
+      6.6,
+      6.6,
+      8.4,
+      8.4,
+      8.7,
+      8.7,
+      10.0
+    ],
+    "ffmpeg_scene": [],
+    "opencv_diff": [],
+    "transition_hint": []
+  },
+  "accepted_boundaries": [
+    0.0,
+    6.6,
+    10.0
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start_time": 0.0,
+      "end_time": 6.6,
+      "duration": 6.6,
+      "start_frame": 0,
+      "end_frame": 198,
+      "label": "visual_scene"
+    },
+    {
+      "id": 2,
+      "start_time": 6.6,
+      "end_time": 10.0,
+      "duration": 3.4,
+      "start_frame": 198,
+      "end_frame": 300,
+      "label": "visual_scene"
+    }
+  ]
+}

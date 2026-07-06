@@ -1,0 +1,920 @@
+[
+  {
+    "source": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_01.mp4",
+    "optimized": "",
+    "contact_sheet": "/Users/bytedance/Documents/trae_projects/Sound-Effect/runs/raw-video-optimization-blueprint-dry-run/review/contact_sheets/video_01.jpg",
+    "source_meta": {
+      "path": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_01.mp4",
+      "duration": 8.545011,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "video_codec": "h264",
+      "has_audio": true,
+      "audio_codec": "aac",
+      "size_bytes": 381210
+    },
+    "output_meta": null,
+    "edit_plan": {
+      "mode": "advanced",
+      "strategy": "short-ad",
+      "source_in": 0.0,
+      "source_out": 8.545011,
+      "output_duration": 8.545011,
+      "confidence": "medium",
+      "actions": [
+        "technical_polish"
+      ],
+      "notes": [
+        "Detected 0 black ranges and 1 frozen ranges.",
+        "Only leading/trailing high-confidence waste is eligible for automatic trimming.",
+        "Trim rejected because it would make the output too short or invalid.",
+        "Short-ad strategy skipped because source is already short."
+      ],
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 8.545,
+          "duration": 8.545,
+          "purpose": "safe_continuous_trim"
+        }
+      ]
+    },
+    "status": "planned",
+    "flags": []
+  },
+  {
+    "source": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_02.mp4",
+    "optimized": "",
+    "contact_sheet": "/Users/bytedance/Documents/trae_projects/Sound-Effect/runs/raw-video-optimization-blueprint-dry-run/review/contact_sheets/video_02.jpg",
+    "source_meta": {
+      "path": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_02.mp4",
+      "duration": 71.466,
+      "width": 1080,
+      "height": 1920,
+      "fps": 24.0,
+      "video_codec": "h264",
+      "has_audio": true,
+      "audio_codec": "aac",
+      "size_bytes": 16311741
+    },
+    "output_meta": null,
+    "edit_plan": {
+      "mode": "advanced",
+      "strategy": "short-ad",
+      "source_in": 0.0,
+      "source_out": 71.466,
+      "output_duration": 26.541667,
+      "confidence": "review_required",
+      "actions": [
+        "short_ad_blueprint",
+        "technical_polish"
+      ],
+      "notes": [
+        "Detected 0 black ranges and 4 frozen ranges.",
+        "Only leading/trailing high-confidence waste is eligible for automatic trimming.",
+        "Detected scene-change anchors: 19.21, 21.25, 23.88, 44.75, 50.88, 52.79, 57.67, 62.46, 68.12.",
+        "Short-ad strategy creates a multi-segment blueprint for review; rendering requires later confirmation."
+      ],
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 4.0,
+          "duration": 4.0,
+          "purpose": "hook"
+        },
+        {
+          "start": 16.208,
+          "end": 25.75,
+          "duration": 9.542,
+          "purpose": "problem_or_setup+evidence_insert_1+evidence_insert_2"
+        },
+        {
+          "start": 52.792,
+          "end": 57.792,
+          "duration": 5.0,
+          "purpose": "result_or_transformation_1"
+        },
+        {
+          "start": 57.667,
+          "end": 62.667,
+          "duration": 5.0,
+          "purpose": "result_or_transformation_2"
+        },
+        {
+          "start": 68.466,
+          "end": 71.466,
+          "duration": 3.0,
+          "purpose": "ending_or_cta"
+        }
+      ]
+    },
+    "status": "planned",
+    "flags": [
+      "planned_duration_change"
+    ]
+  },
+  {
+    "source": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_03.mp4",
+    "optimized": "",
+    "contact_sheet": "/Users/bytedance/Documents/trae_projects/Sound-Effect/runs/raw-video-optimization-blueprint-dry-run/review/contact_sheets/video_03.jpg",
+    "source_meta": {
+      "path": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_03.mp4",
+      "duration": 19.613084,
+      "width": 1080,
+      "height": 1920,
+      "fps": 29.929,
+      "video_codec": "h264",
+      "has_audio": true,
+      "audio_codec": "aac",
+      "size_bytes": 11646015
+    },
+    "output_meta": null,
+    "edit_plan": {
+      "mode": "advanced",
+      "strategy": "short-ad",
+      "source_in": 0.0,
+      "source_out": 19.613084,
+      "output_duration": 19.613084,
+      "confidence": "medium",
+      "actions": [
+        "technical_polish"
+      ],
+      "notes": [
+        "Detected 0 black ranges and 0 frozen ranges.",
+        "Only leading/trailing high-confidence waste is eligible for automatic trimming.",
+        "Short-ad strategy skipped because source is already short."
+      ],
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 19.613,
+          "duration": 19.613,
+          "purpose": "safe_continuous_trim"
+        }
+      ]
+    },
+    "status": "planned",
+    "flags": []
+  },
+  {
+    "source": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_04.mp4",
+    "optimized": "",
+    "contact_sheet": "/Users/bytedance/Documents/trae_projects/Sound-Effect/runs/raw-video-optimization-blueprint-dry-run/review/contact_sheets/video_04.jpg",
+    "source_meta": {
+      "path": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_04.mp4",
+      "duration": 30.416009,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "video_codec": "h264",
+      "has_audio": true,
+      "audio_codec": "aac",
+      "size_bytes": 35989757
+    },
+    "output_meta": null,
+    "edit_plan": {
+      "mode": "advanced",
+      "strategy": "short-ad",
+      "source_in": 0.0,
+      "source_out": 30.416009,
+      "output_duration": 30.416009,
+      "confidence": "medium",
+      "actions": [
+        "technical_polish"
+      ],
+      "notes": [
+        "Detected 0 black ranges and 0 frozen ranges.",
+        "Only leading/trailing high-confidence waste is eligible for automatic trimming.",
+        "Short-ad strategy skipped because source is already short."
+      ],
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 30.416,
+          "duration": 30.416,
+          "purpose": "safe_continuous_trim"
+        }
+      ]
+    },
+    "status": "planned",
+    "flags": []
+  },
+  {
+    "source": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_05.mp4",
+    "optimized": "",
+    "contact_sheet": "/Users/bytedance/Documents/trae_projects/Sound-Effect/runs/raw-video-optimization-blueprint-dry-run/review/contact_sheets/video_05.jpg",
+    "source_meta": {
+      "path": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_05.mp4",
+      "duration": 34.087007,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "video_codec": "h264",
+      "has_audio": true,
+      "audio_codec": "aac",
+      "size_bytes": 17184611
+    },
+    "output_meta": null,
+    "edit_plan": {
+      "mode": "advanced",
+      "strategy": "short-ad",
+      "source_in": 0.0,
+      "source_out": 34.087007,
+      "output_duration": 34.087007,
+      "confidence": "medium",
+      "actions": [
+        "technical_polish"
+      ],
+      "notes": [
+        "Detected 0 black ranges and 0 frozen ranges.",
+        "Only leading/trailing high-confidence waste is eligible for automatic trimming.",
+        "Short-ad strategy skipped because source is already short."
+      ],
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 34.087,
+          "duration": 34.087,
+          "purpose": "safe_continuous_trim"
+        }
+      ]
+    },
+    "status": "planned",
+    "flags": []
+  },
+  {
+    "source": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_06.mp4",
+    "optimized": "",
+    "contact_sheet": "/Users/bytedance/Documents/trae_projects/Sound-Effect/runs/raw-video-optimization-blueprint-dry-run/review/contact_sheets/video_06.jpg",
+    "source_meta": {
+      "path": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_06.mp4",
+      "duration": 32.8,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "video_codec": "h264",
+      "has_audio": true,
+      "audio_codec": "aac",
+      "size_bytes": 13825704
+    },
+    "output_meta": null,
+    "edit_plan": {
+      "mode": "advanced",
+      "strategy": "short-ad",
+      "source_in": 0.0,
+      "source_out": 32.8,
+      "output_duration": 32.8,
+      "confidence": "medium",
+      "actions": [
+        "technical_polish"
+      ],
+      "notes": [
+        "Detected 0 black ranges and 0 frozen ranges.",
+        "Only leading/trailing high-confidence waste is eligible for automatic trimming.",
+        "Short-ad strategy skipped because source is already short."
+      ],
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 32.8,
+          "duration": 32.8,
+          "purpose": "safe_continuous_trim"
+        }
+      ]
+    },
+    "status": "planned",
+    "flags": []
+  },
+  {
+    "source": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_07.mp4",
+    "optimized": "",
+    "contact_sheet": "/Users/bytedance/Documents/trae_projects/Sound-Effect/runs/raw-video-optimization-blueprint-dry-run/review/contact_sheets/video_07.jpg",
+    "source_meta": {
+      "path": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_07.mp4",
+      "duration": 48.09,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "video_codec": "h264",
+      "has_audio": true,
+      "audio_codec": "aac",
+      "size_bytes": 37766798
+    },
+    "output_meta": null,
+    "edit_plan": {
+      "mode": "advanced",
+      "strategy": "short-ad",
+      "source_in": 0.0,
+      "source_out": 48.09,
+      "output_duration": 22.733334,
+      "confidence": "review_required",
+      "actions": [
+        "short_ad_blueprint",
+        "technical_polish"
+      ],
+      "notes": [
+        "Detected 0 black ranges and 0 frozen ranges.",
+        "Only leading/trailing high-confidence waste is eligible for automatic trimming.",
+        "Detected scene-change anchors: 0.93, 1.83, 2.47, 3.27, 4.73, 5.63, 9.27, 10.00, 11.27, 12.43, 13.67, 14.33, 15.27, 16.27, 17.23, 18.57, 19.13, 20.03, 21.13, 21.83, 22.93, 23.80, 26.50, 27.47, 28.53, 29.67, 30.77, 32.50, 33.17, 33.93, 34.80.",
+        "Short-ad strategy creates a multi-segment blueprint for review; rendering requires later confirmation."
+      ],
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 4.0,
+          "duration": 4.0,
+          "purpose": "hook"
+        },
+        {
+          "start": 6.267,
+          "end": 11.267,
+          "duration": 5.0,
+          "purpose": "problem_or_setup"
+        },
+        {
+          "start": 12.433,
+          "end": 18.167,
+          "duration": 5.733,
+          "purpose": "evidence_insert_1+evidence_insert_2"
+        },
+        {
+          "start": 34.8,
+          "end": 39.8,
+          "duration": 5.0,
+          "purpose": "result_or_transformation_1"
+        },
+        {
+          "start": 45.09,
+          "end": 48.09,
+          "duration": 3.0,
+          "purpose": "ending_or_cta"
+        }
+      ]
+    },
+    "status": "planned",
+    "flags": [
+      "planned_duration_change"
+    ]
+  },
+  {
+    "source": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_08.mp4",
+    "optimized": "",
+    "contact_sheet": "/Users/bytedance/Documents/trae_projects/Sound-Effect/runs/raw-video-optimization-blueprint-dry-run/review/contact_sheets/video_08.jpg",
+    "source_meta": {
+      "path": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_08.mp4",
+      "duration": 17.033333,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "video_codec": "h264",
+      "has_audio": true,
+      "audio_codec": "aac",
+      "size_bytes": 6784559
+    },
+    "output_meta": null,
+    "edit_plan": {
+      "mode": "advanced",
+      "strategy": "short-ad",
+      "source_in": 0.0,
+      "source_out": 17.033333,
+      "output_duration": 17.033333,
+      "confidence": "medium",
+      "actions": [
+        "technical_polish"
+      ],
+      "notes": [
+        "Detected 0 black ranges and 0 frozen ranges.",
+        "Only leading/trailing high-confidence waste is eligible for automatic trimming.",
+        "Short-ad strategy skipped because source is already short."
+      ],
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 17.033,
+          "duration": 17.033,
+          "purpose": "safe_continuous_trim"
+        }
+      ]
+    },
+    "status": "planned",
+    "flags": []
+  },
+  {
+    "source": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_11.mp4",
+    "optimized": "",
+    "contact_sheet": "/Users/bytedance/Documents/trae_projects/Sound-Effect/runs/raw-video-optimization-blueprint-dry-run/review/contact_sheets/video_11.jpg",
+    "source_meta": {
+      "path": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_11.mp4",
+      "duration": 9.533333,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "video_codec": "hevc",
+      "has_audio": true,
+      "audio_codec": "aac",
+      "size_bytes": 42863961
+    },
+    "output_meta": null,
+    "edit_plan": {
+      "mode": "advanced",
+      "strategy": "short-ad",
+      "source_in": 0.0,
+      "source_out": 9.533333,
+      "output_duration": 9.533333,
+      "confidence": "medium",
+      "actions": [
+        "technical_polish"
+      ],
+      "notes": [
+        "Detected 0 black ranges and 0 frozen ranges.",
+        "Only leading/trailing high-confidence waste is eligible for automatic trimming.",
+        "Short-ad strategy skipped because source is already short."
+      ],
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 9.533,
+          "duration": 9.533,
+          "purpose": "safe_continuous_trim"
+        }
+      ]
+    },
+    "status": "planned",
+    "flags": []
+  },
+  {
+    "source": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_12.mp4",
+    "optimized": "",
+    "contact_sheet": "/Users/bytedance/Documents/trae_projects/Sound-Effect/runs/raw-video-optimization-blueprint-dry-run/review/contact_sheets/video_12.jpg",
+    "source_meta": {
+      "path": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_12.mp4",
+      "duration": 8.291667,
+      "width": 1080,
+      "height": 1920,
+      "fps": 24.0,
+      "video_codec": "h264",
+      "has_audio": true,
+      "audio_codec": "aac",
+      "size_bytes": 16980052
+    },
+    "output_meta": null,
+    "edit_plan": {
+      "mode": "advanced",
+      "strategy": "short-ad",
+      "source_in": 0.0,
+      "source_out": 8.291667,
+      "output_duration": 8.291667,
+      "confidence": "medium",
+      "actions": [
+        "technical_polish"
+      ],
+      "notes": [
+        "Detected 0 black ranges and 0 frozen ranges.",
+        "Only leading/trailing high-confidence waste is eligible for automatic trimming.",
+        "Short-ad strategy skipped because source is already short."
+      ],
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 8.292,
+          "duration": 8.292,
+          "purpose": "safe_continuous_trim"
+        }
+      ]
+    },
+    "status": "planned",
+    "flags": []
+  },
+  {
+    "source": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_13.mp4",
+    "optimized": "",
+    "contact_sheet": "/Users/bytedance/Documents/trae_projects/Sound-Effect/runs/raw-video-optimization-blueprint-dry-run/review/contact_sheets/video_13.jpg",
+    "source_meta": {
+      "path": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_13.mp4",
+      "duration": 26.688,
+      "width": 720,
+      "height": 1280,
+      "fps": 30.0,
+      "video_codec": "h264",
+      "has_audio": true,
+      "audio_codec": "aac",
+      "size_bytes": 2086718
+    },
+    "output_meta": null,
+    "edit_plan": {
+      "mode": "advanced",
+      "strategy": "short-ad",
+      "source_in": 0.0,
+      "source_out": 26.688,
+      "output_duration": 26.688,
+      "confidence": "medium",
+      "actions": [
+        "technical_polish"
+      ],
+      "notes": [
+        "Detected 0 black ranges and 0 frozen ranges.",
+        "Only leading/trailing high-confidence waste is eligible for automatic trimming.",
+        "Short-ad strategy skipped because source is already short."
+      ],
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 26.688,
+          "duration": 26.688,
+          "purpose": "safe_continuous_trim"
+        }
+      ]
+    },
+    "status": "planned",
+    "flags": []
+  },
+  {
+    "source": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_14.mp4",
+    "optimized": "",
+    "contact_sheet": "/Users/bytedance/Documents/trae_projects/Sound-Effect/runs/raw-video-optimization-blueprint-dry-run/review/contact_sheets/video_14.jpg",
+    "source_meta": {
+      "path": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_14.mp4",
+      "duration": 71.766667,
+      "width": 1080,
+      "height": 1906,
+      "fps": 29.999999860659546,
+      "video_codec": "hevc",
+      "has_audio": true,
+      "audio_codec": "aac",
+      "size_bytes": 49968265
+    },
+    "output_meta": null,
+    "edit_plan": {
+      "mode": "advanced",
+      "strategy": "short-ad",
+      "source_in": 0.0,
+      "source_out": 71.766667,
+      "output_duration": 16.5,
+      "confidence": "review_required",
+      "actions": [
+        "short_ad_blueprint",
+        "technical_polish"
+      ],
+      "notes": [
+        "Detected 0 black ranges and 0 frozen ranges.",
+        "Only leading/trailing high-confidence waste is eligible for automatic trimming.",
+        "Detected scene-change anchors: 16.27, 35.73.",
+        "Short-ad strategy creates a multi-segment blueprint for review; rendering requires later confirmation."
+      ],
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 4.0,
+          "duration": 4.0,
+          "purpose": "hook"
+        },
+        {
+          "start": 13.267,
+          "end": 18.267,
+          "duration": 5.0,
+          "purpose": "problem_or_setup"
+        },
+        {
+          "start": 35.733,
+          "end": 40.233,
+          "duration": 4.5,
+          "purpose": "evidence_insert_1"
+        },
+        {
+          "start": 68.767,
+          "end": 71.767,
+          "duration": 3.0,
+          "purpose": "ending_or_cta"
+        }
+      ]
+    },
+    "status": "planned",
+    "flags": [
+      "planned_duration_change"
+    ]
+  },
+  {
+    "source": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_15.mp4",
+    "optimized": "",
+    "contact_sheet": "/Users/bytedance/Documents/trae_projects/Sound-Effect/runs/raw-video-optimization-blueprint-dry-run/review/contact_sheets/video_15.jpg",
+    "source_meta": {
+      "path": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_15.mp4",
+      "duration": 18.633333,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "video_codec": "h264",
+      "has_audio": true,
+      "audio_codec": "aac",
+      "size_bytes": 32460824
+    },
+    "output_meta": null,
+    "edit_plan": {
+      "mode": "advanced",
+      "strategy": "short-ad",
+      "source_in": 0.0,
+      "source_out": 18.633333,
+      "output_duration": 18.633333,
+      "confidence": "medium",
+      "actions": [
+        "technical_polish"
+      ],
+      "notes": [
+        "Detected 0 black ranges and 2 frozen ranges.",
+        "Only leading/trailing high-confidence waste is eligible for automatic trimming.",
+        "Short-ad strategy skipped because source is already short."
+      ],
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 18.633,
+          "duration": 18.633,
+          "purpose": "safe_continuous_trim"
+        }
+      ]
+    },
+    "status": "planned",
+    "flags": []
+  },
+  {
+    "source": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_16.mp4",
+    "optimized": "",
+    "contact_sheet": "/Users/bytedance/Documents/trae_projects/Sound-Effect/runs/raw-video-optimization-blueprint-dry-run/review/contact_sheets/video_16.jpg",
+    "source_meta": {
+      "path": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_16.mp4",
+      "duration": 10.0,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "video_codec": "h264",
+      "has_audio": true,
+      "audio_codec": "aac",
+      "size_bytes": 11176417
+    },
+    "output_meta": null,
+    "edit_plan": {
+      "mode": "advanced",
+      "strategy": "short-ad",
+      "source_in": 0.0,
+      "source_out": 10.0,
+      "output_duration": 10.0,
+      "confidence": "medium",
+      "actions": [
+        "technical_polish"
+      ],
+      "notes": [
+        "Detected 0 black ranges and 0 frozen ranges.",
+        "Only leading/trailing high-confidence waste is eligible for automatic trimming.",
+        "Short-ad strategy skipped because source is already short."
+      ],
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 10.0,
+          "duration": 10.0,
+          "purpose": "safe_continuous_trim"
+        }
+      ]
+    },
+    "status": "planned",
+    "flags": []
+  },
+  {
+    "source": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_17.mp4",
+    "optimized": "",
+    "contact_sheet": "/Users/bytedance/Documents/trae_projects/Sound-Effect/runs/raw-video-optimization-blueprint-dry-run/review/contact_sheets/video_17.jpg",
+    "source_meta": {
+      "path": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_17.mp4",
+      "duration": 25.733333,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "video_codec": "h264",
+      "has_audio": true,
+      "audio_codec": "aac",
+      "size_bytes": 243190301
+    },
+    "output_meta": null,
+    "edit_plan": {
+      "mode": "advanced",
+      "strategy": "short-ad",
+      "source_in": 0.0,
+      "source_out": 25.733333,
+      "output_duration": 25.733333,
+      "confidence": "medium",
+      "actions": [
+        "technical_polish"
+      ],
+      "notes": [
+        "Detected 0 black ranges and 0 frozen ranges.",
+        "Only leading/trailing high-confidence waste is eligible for automatic trimming.",
+        "Short-ad strategy skipped because source is already short."
+      ],
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 25.733,
+          "duration": 25.733,
+          "purpose": "safe_continuous_trim"
+        }
+      ]
+    },
+    "status": "planned",
+    "flags": []
+  },
+  {
+    "source": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_18.mp4",
+    "optimized": "",
+    "contact_sheet": "/Users/bytedance/Documents/trae_projects/Sound-Effect/runs/raw-video-optimization-blueprint-dry-run/review/contact_sheets/video_18.jpg",
+    "source_meta": {
+      "path": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_18.mp4",
+      "duration": 70.819002,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "video_codec": "hevc",
+      "has_audio": true,
+      "audio_codec": "aac",
+      "size_bytes": 87654018
+    },
+    "output_meta": null,
+    "edit_plan": {
+      "mode": "advanced",
+      "strategy": "short-ad",
+      "source_in": 0.0,
+      "source_out": 70.819002,
+      "output_duration": 20.5,
+      "confidence": "review_required",
+      "actions": [
+        "short_ad_blueprint",
+        "technical_polish"
+      ],
+      "notes": [
+        "Detected 0 black ranges and 0 frozen ranges.",
+        "Only leading/trailing high-confidence waste is eligible for automatic trimming.",
+        "Detected scene-change anchors: 6.33, 18.90, 19.90, 31.03, 47.87, 49.67, 56.23.",
+        "Short-ad strategy creates a multi-segment blueprint for review; rendering requires later confirmation."
+      ],
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 4.0,
+          "duration": 4.0,
+          "purpose": "hook"
+        },
+        {
+          "start": 15.9,
+          "end": 24.4,
+          "duration": 8.5,
+          "purpose": "problem_or_setup+evidence_insert_1+evidence_insert_2"
+        },
+        {
+          "start": 56.233,
+          "end": 61.233,
+          "duration": 5.0,
+          "purpose": "result_or_transformation_1"
+        },
+        {
+          "start": 67.819,
+          "end": 70.819,
+          "duration": 3.0,
+          "purpose": "ending_or_cta"
+        }
+      ]
+    },
+    "status": "planned",
+    "flags": [
+      "planned_duration_change"
+    ]
+  },
+  {
+    "source": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_20.mp4",
+    "optimized": "",
+    "contact_sheet": "/Users/bytedance/Documents/trae_projects/Sound-Effect/runs/raw-video-optimization-blueprint-dry-run/review/contact_sheets/video_20.jpg",
+    "source_meta": {
+      "path": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_20.mp4",
+      "duration": 22.0,
+      "width": 1242,
+      "height": 2208,
+      "fps": 25.0,
+      "video_codec": "h264",
+      "has_audio": true,
+      "audio_codec": "aac",
+      "size_bytes": 39511102
+    },
+    "output_meta": null,
+    "edit_plan": {
+      "mode": "advanced",
+      "strategy": "short-ad",
+      "source_in": 0.0,
+      "source_out": 22.0,
+      "output_duration": 22.0,
+      "confidence": "medium",
+      "actions": [
+        "technical_polish"
+      ],
+      "notes": [
+        "Detected 0 black ranges and 0 frozen ranges.",
+        "Only leading/trailing high-confidence waste is eligible for automatic trimming.",
+        "Short-ad strategy skipped because source is already short."
+      ],
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 22.0,
+          "duration": 22.0,
+          "purpose": "safe_continuous_trim"
+        }
+      ]
+    },
+    "status": "planned",
+    "flags": []
+  },
+  {
+    "source": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_21.mp4",
+    "optimized": "",
+    "contact_sheet": "/Users/bytedance/Documents/trae_projects/Sound-Effect/runs/raw-video-optimization-blueprint-dry-run/review/contact_sheets/video_21.jpg",
+    "source_meta": {
+      "path": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_21.mp4",
+      "duration": 22.392,
+      "width": 2160,
+      "height": 3840,
+      "fps": 24.0,
+      "video_codec": "h264",
+      "has_audio": true,
+      "audio_codec": "mp3",
+      "size_bytes": 108607430
+    },
+    "output_meta": null,
+    "edit_plan": {
+      "mode": "advanced",
+      "strategy": "short-ad",
+      "source_in": 0.0,
+      "source_out": 22.392,
+      "output_duration": 22.392,
+      "confidence": "medium",
+      "actions": [
+        "technical_polish"
+      ],
+      "notes": [
+        "Detected 0 black ranges and 0 frozen ranges.",
+        "Only leading/trailing high-confidence waste is eligible for automatic trimming.",
+        "Short-ad strategy skipped because source is already short."
+      ],
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 22.392,
+          "duration": 22.392,
+          "purpose": "safe_continuous_trim"
+        }
+      ]
+    },
+    "status": "planned",
+    "flags": []
+  },
+  {
+    "source": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_target_tiktok.mp4",
+    "optimized": "",
+    "contact_sheet": "/Users/bytedance/Documents/trae_projects/Sound-Effect/runs/raw-video-optimization-blueprint-dry-run/review/contact_sheets/video_target_tiktok.jpg",
+    "source_meta": {
+      "path": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_target_tiktok.mp4",
+      "duration": 30.15,
+      "width": 1080,
+      "height": 1920,
+      "fps": 32.0,
+      "video_codec": "h264",
+      "has_audio": true,
+      "audio_codec": "aac",
+      "size_bytes": 20126947
+    },
+    "output_meta": null,
+    "edit_plan": {
+      "mode": "advanced",
+      "strategy": "short-ad",
+      "source_in": 0.0,
+      "source_out": 30.15,
+      "output_duration": 30.15,
+      "confidence": "medium",
+      "actions": [
+        "technical_polish"
+      ],
+      "notes": [
+        "Detected 0 black ranges and 0 frozen ranges.",
+        "Only leading/trailing high-confidence waste is eligible for automatic trimming.",
+        "Short-ad strategy skipped because source is already short."
+      ],
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 30.15,
+          "duration": 30.15,
+          "purpose": "safe_continuous_trim"
+        }
+      ]
+    },
+    "status": "planned",
+    "flags": []
+  }
+]

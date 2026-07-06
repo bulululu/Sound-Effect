@@ -1,0 +1,23 @@
+# Runtime outputs
+runs*/
+
+# Python cache / local env
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# OS / editor noise
+.DS_Store
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Generated audio/video intermediates
+raw_sfx/
+cut_sfx/
+music/
+*.analysis.wav

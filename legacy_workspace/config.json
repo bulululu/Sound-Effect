@@ -1,0 +1,41 @@
+{
+  "input_video": "videos/input.mp4",
+  "output_video": "videos/output_with_sounds.mp4",
+  "sound_effects": [
+    {
+      "name": "开场音效",
+      "file": "开场悬疑.mp3",
+      "time": 0.8
+    },
+    {
+      "name": "强调音效",
+      "file": "强调撞击.mp3",
+      "time": 3.5
+    },
+    {
+      "name": "过渡音效",
+      "file": "过渡翻页.mp3",
+      "time": 6.0
+    },
+    {
+      "name": "关键词提示",
+      "file": "关键词叮声.mp3",
+      "time": 8.5
+    },
+    {
+      "name": "强调音效",
+      "file": "强调抽打.mp3",
+      "time": 11.0
+    },
+    {
+      "name": "关键词提示",
+      "file": "关键词水滴.mp3",
+      "time": 13.5
+    },
+    {
+      "name": "结束音效",
+      "file": "结束预告.mp3",
+      "time": 15.0
+    }
+  ]
+}

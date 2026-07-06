@@ -1,0 +1,179 @@
+{
+  "video": "videos_raw/video_target_tiktok.mp4",
+  "fps": 32.0,
+  "total_frames": 964,
+  "duration_sec": 30.15,
+  "num_segments": 10,
+  "sum_segment_durations": 30.15,
+  "boundary_sources": {
+    "pyscenedetect": [
+      0.0,
+      5.562,
+      5.562,
+      5.844,
+      5.844,
+      7.5,
+      7.5,
+      8.469,
+      8.469,
+      14.531,
+      14.531,
+      15.031,
+      15.031,
+      17.312,
+      17.312,
+      18.188,
+      18.188,
+      18.938,
+      18.938,
+      19.375,
+      19.375,
+      22.031,
+      22.031,
+      30.125
+    ],
+    "pyscenedetect_secondary": [
+      0.0,
+      5.562,
+      5.562,
+      5.875,
+      5.875,
+      7.375,
+      7.375,
+      9.0,
+      9.0,
+      14.5,
+      14.5,
+      15.062,
+      15.062,
+      17.125,
+      17.125,
+      19.375,
+      19.375,
+      22.031,
+      22.031,
+      30.125
+    ],
+    "ffmpeg_scene": [
+      5.562,
+      19.375,
+      22.031
+    ],
+    "opencv_diff": [
+      5.562,
+      14.594,
+      19.375,
+      22.031,
+      26.594
+    ],
+    "transition_hint": [
+      26.594,
+      26.969
+    ]
+  },
+  "accepted_boundaries": [
+    0.0,
+    5.562,
+    8.469,
+    9.0,
+    14.531,
+    15.031,
+    19.375,
+    22.031,
+    26.594,
+    26.969,
+    30.15
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start_time": 0.0,
+      "end_time": 5.562,
+      "duration": 5.562,
+      "start_frame": 0,
+      "end_frame": 178,
+      "label": "visual_scene"
+    },
+    {
+      "id": 2,
+      "start_time": 5.562,
+      "end_time": 8.469,
+      "duration": 2.906,
+      "start_frame": 178,
+      "end_frame": 271,
+      "label": "visual_scene"
+    },
+    {
+      "id": 3,
+      "start_time": 8.469,
+      "end_time": 9.0,
+      "duration": 0.531,
+      "start_frame": 271,
+      "end_frame": 288,
+      "label": "transition"
+    },
+    {
+      "id": 4,
+      "start_time": 9.0,
+      "end_time": 14.531,
+      "duration": 5.531,
+      "start_frame": 288,
+      "end_frame": 465,
+      "label": "visual_scene"
+    },
+    {
+      "id": 5,
+      "start_time": 14.531,
+      "end_time": 15.031,
+      "duration": 0.5,
+      "start_frame": 465,
+      "end_frame": 481,
+      "label": "transition"
+    },
+    {
+      "id": 6,
+      "start_time": 15.031,
+      "end_time": 19.375,
+      "duration": 4.344,
+      "start_frame": 481,
+      "end_frame": 620,
+      "label": "visual_scene"
+    },
+    {
+      "id": 7,
+      "start_time": 19.375,
+      "end_time": 22.031,
+      "duration": 2.656,
+      "start_frame": 620,
+      "end_frame": 705,
+      "label": "visual_scene"
+    },
+    {
+      "id": 8,
+      "start_time": 22.031,
+      "end_time": 26.594,
+      "duration": 4.562,
+      "start_frame": 705,
+      "end_frame": 851,
+      "label": "visual_scene"
+    },
+    {
+      "id": 9,
+      "start_time": 26.594,
+      "end_time": 26.969,
+      "duration": 0.375,
+      "start_frame": 851,
+      "end_frame": 863,
+      "label": "transition"
+    },
+    {
+      "id": 10,
+      "start_time": 26.969,
+      "end_time": 30.15,
+      "duration": 3.181,
+      "start_frame": 863,
+      "end_frame": 965,
+      "label": "visual_scene"
+    }
+  ]
+}

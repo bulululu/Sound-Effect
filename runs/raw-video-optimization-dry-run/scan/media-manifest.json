@@ -1,0 +1,630 @@
+[
+  {
+    "source": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_01.mp4",
+    "optimized": "",
+    "contact_sheet": "/Users/bytedance/Documents/trae_projects/Sound-Effect/runs/raw-video-optimization-dry-run/review/contact_sheets/video_01.jpg",
+    "source_meta": {
+      "path": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_01.mp4",
+      "duration": 8.545011,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "video_codec": "h264",
+      "has_audio": true,
+      "audio_codec": "aac",
+      "size_bytes": 381210
+    },
+    "output_meta": null,
+    "edit_plan": {
+      "mode": "advanced",
+      "source_in": 0.0,
+      "source_out": 8.545011,
+      "output_duration": 8.545011,
+      "confidence": "medium",
+      "actions": [
+        "technical_polish"
+      ],
+      "notes": [
+        "Detected 0 black ranges and 1 frozen ranges.",
+        "Only leading/trailing high-confidence waste is eligible for automatic trimming.",
+        "Trim rejected because it would make the output too short or invalid."
+      ]
+    },
+    "status": "planned",
+    "flags": []
+  },
+  {
+    "source": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_02.mp4",
+    "optimized": "",
+    "contact_sheet": "/Users/bytedance/Documents/trae_projects/Sound-Effect/runs/raw-video-optimization-dry-run/review/contact_sheets/video_02.jpg",
+    "source_meta": {
+      "path": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_02.mp4",
+      "duration": 71.466,
+      "width": 1080,
+      "height": 1920,
+      "fps": 24.0,
+      "video_codec": "h264",
+      "has_audio": true,
+      "audio_codec": "aac",
+      "size_bytes": 16311741
+    },
+    "output_meta": null,
+    "edit_plan": {
+      "mode": "advanced",
+      "source_in": 0.0,
+      "source_out": 71.466,
+      "output_duration": 71.466,
+      "confidence": "medium",
+      "actions": [
+        "technical_polish"
+      ],
+      "notes": [
+        "Detected 0 black ranges and 4 frozen ranges.",
+        "Only leading/trailing high-confidence waste is eligible for automatic trimming."
+      ]
+    },
+    "status": "planned",
+    "flags": []
+  },
+  {
+    "source": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_03.mp4",
+    "optimized": "",
+    "contact_sheet": "/Users/bytedance/Documents/trae_projects/Sound-Effect/runs/raw-video-optimization-dry-run/review/contact_sheets/video_03.jpg",
+    "source_meta": {
+      "path": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_03.mp4",
+      "duration": 19.613084,
+      "width": 1080,
+      "height": 1920,
+      "fps": 29.929,
+      "video_codec": "h264",
+      "has_audio": true,
+      "audio_codec": "aac",
+      "size_bytes": 11646015
+    },
+    "output_meta": null,
+    "edit_plan": {
+      "mode": "advanced",
+      "source_in": 0.0,
+      "source_out": 19.613084,
+      "output_duration": 19.613084,
+      "confidence": "medium",
+      "actions": [
+        "technical_polish"
+      ],
+      "notes": [
+        "Detected 0 black ranges and 0 frozen ranges.",
+        "Only leading/trailing high-confidence waste is eligible for automatic trimming."
+      ]
+    },
+    "status": "planned",
+    "flags": []
+  },
+  {
+    "source": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_04.mp4",
+    "optimized": "",
+    "contact_sheet": "/Users/bytedance/Documents/trae_projects/Sound-Effect/runs/raw-video-optimization-dry-run/review/contact_sheets/video_04.jpg",
+    "source_meta": {
+      "path": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_04.mp4",
+      "duration": 30.416009,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "video_codec": "h264",
+      "has_audio": true,
+      "audio_codec": "aac",
+      "size_bytes": 35989757
+    },
+    "output_meta": null,
+    "edit_plan": {
+      "mode": "advanced",
+      "source_in": 0.0,
+      "source_out": 30.416009,
+      "output_duration": 30.416009,
+      "confidence": "medium",
+      "actions": [
+        "technical_polish"
+      ],
+      "notes": [
+        "Detected 0 black ranges and 0 frozen ranges.",
+        "Only leading/trailing high-confidence waste is eligible for automatic trimming."
+      ]
+    },
+    "status": "planned",
+    "flags": []
+  },
+  {
+    "source": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_05.mp4",
+    "optimized": "",
+    "contact_sheet": "/Users/bytedance/Documents/trae_projects/Sound-Effect/runs/raw-video-optimization-dry-run/review/contact_sheets/video_05.jpg",
+    "source_meta": {
+      "path": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_05.mp4",
+      "duration": 34.087007,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "video_codec": "h264",
+      "has_audio": true,
+      "audio_codec": "aac",
+      "size_bytes": 17184611
+    },
+    "output_meta": null,
+    "edit_plan": {
+      "mode": "advanced",
+      "source_in": 0.0,
+      "source_out": 34.087007,
+      "output_duration": 34.087007,
+      "confidence": "medium",
+      "actions": [
+        "technical_polish"
+      ],
+      "notes": [
+        "Detected 0 black ranges and 0 frozen ranges.",
+        "Only leading/trailing high-confidence waste is eligible for automatic trimming."
+      ]
+    },
+    "status": "planned",
+    "flags": []
+  },
+  {
+    "source": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_06.mp4",
+    "optimized": "",
+    "contact_sheet": "/Users/bytedance/Documents/trae_projects/Sound-Effect/runs/raw-video-optimization-dry-run/review/contact_sheets/video_06.jpg",
+    "source_meta": {
+      "path": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_06.mp4",
+      "duration": 32.8,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "video_codec": "h264",
+      "has_audio": true,
+      "audio_codec": "aac",
+      "size_bytes": 13825704
+    },
+    "output_meta": null,
+    "edit_plan": {
+      "mode": "advanced",
+      "source_in": 0.0,
+      "source_out": 32.8,
+      "output_duration": 32.8,
+      "confidence": "medium",
+      "actions": [
+        "technical_polish"
+      ],
+      "notes": [
+        "Detected 0 black ranges and 0 frozen ranges.",
+        "Only leading/trailing high-confidence waste is eligible for automatic trimming."
+      ]
+    },
+    "status": "planned",
+    "flags": []
+  },
+  {
+    "source": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_07.mp4",
+    "optimized": "",
+    "contact_sheet": "/Users/bytedance/Documents/trae_projects/Sound-Effect/runs/raw-video-optimization-dry-run/review/contact_sheets/video_07.jpg",
+    "source_meta": {
+      "path": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_07.mp4",
+      "duration": 48.09,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "video_codec": "h264",
+      "has_audio": true,
+      "audio_codec": "aac",
+      "size_bytes": 37766798
+    },
+    "output_meta": null,
+    "edit_plan": {
+      "mode": "advanced",
+      "source_in": 0.0,
+      "source_out": 48.09,
+      "output_duration": 48.09,
+      "confidence": "medium",
+      "actions": [
+        "technical_polish"
+      ],
+      "notes": [
+        "Detected 0 black ranges and 0 frozen ranges.",
+        "Only leading/trailing high-confidence waste is eligible for automatic trimming."
+      ]
+    },
+    "status": "planned",
+    "flags": []
+  },
+  {
+    "source": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_08.mp4",
+    "optimized": "",
+    "contact_sheet": "/Users/bytedance/Documents/trae_projects/Sound-Effect/runs/raw-video-optimization-dry-run/review/contact_sheets/video_08.jpg",
+    "source_meta": {
+      "path": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_08.mp4",
+      "duration": 17.033333,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "video_codec": "h264",
+      "has_audio": true,
+      "audio_codec": "aac",
+      "size_bytes": 6784559
+    },
+    "output_meta": null,
+    "edit_plan": {
+      "mode": "advanced",
+      "source_in": 0.0,
+      "source_out": 17.033333,
+      "output_duration": 17.033333,
+      "confidence": "medium",
+      "actions": [
+        "technical_polish"
+      ],
+      "notes": [
+        "Detected 0 black ranges and 0 frozen ranges.",
+        "Only leading/trailing high-confidence waste is eligible for automatic trimming."
+      ]
+    },
+    "status": "planned",
+    "flags": []
+  },
+  {
+    "source": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_11.mp4",
+    "optimized": "",
+    "contact_sheet": "/Users/bytedance/Documents/trae_projects/Sound-Effect/runs/raw-video-optimization-dry-run/review/contact_sheets/video_11.jpg",
+    "source_meta": {
+      "path": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_11.mp4",
+      "duration": 9.533333,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "video_codec": "hevc",
+      "has_audio": true,
+      "audio_codec": "aac",
+      "size_bytes": 42863961
+    },
+    "output_meta": null,
+    "edit_plan": {
+      "mode": "advanced",
+      "source_in": 0.0,
+      "source_out": 9.533333,
+      "output_duration": 9.533333,
+      "confidence": "medium",
+      "actions": [
+        "technical_polish"
+      ],
+      "notes": [
+        "Detected 0 black ranges and 0 frozen ranges.",
+        "Only leading/trailing high-confidence waste is eligible for automatic trimming."
+      ]
+    },
+    "status": "planned",
+    "flags": []
+  },
+  {
+    "source": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_12.mp4",
+    "optimized": "",
+    "contact_sheet": "/Users/bytedance/Documents/trae_projects/Sound-Effect/runs/raw-video-optimization-dry-run/review/contact_sheets/video_12.jpg",
+    "source_meta": {
+      "path": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_12.mp4",
+      "duration": 8.291667,
+      "width": 1080,
+      "height": 1920,
+      "fps": 24.0,
+      "video_codec": "h264",
+      "has_audio": true,
+      "audio_codec": "aac",
+      "size_bytes": 16980052
+    },
+    "output_meta": null,
+    "edit_plan": {
+      "mode": "advanced",
+      "source_in": 0.0,
+      "source_out": 8.291667,
+      "output_duration": 8.291667,
+      "confidence": "medium",
+      "actions": [
+        "technical_polish"
+      ],
+      "notes": [
+        "Detected 0 black ranges and 0 frozen ranges.",
+        "Only leading/trailing high-confidence waste is eligible for automatic trimming."
+      ]
+    },
+    "status": "planned",
+    "flags": []
+  },
+  {
+    "source": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_13.mp4",
+    "optimized": "",
+    "contact_sheet": "/Users/bytedance/Documents/trae_projects/Sound-Effect/runs/raw-video-optimization-dry-run/review/contact_sheets/video_13.jpg",
+    "source_meta": {
+      "path": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_13.mp4",
+      "duration": 26.688,
+      "width": 720,
+      "height": 1280,
+      "fps": 30.0,
+      "video_codec": "h264",
+      "has_audio": true,
+      "audio_codec": "aac",
+      "size_bytes": 2086718
+    },
+    "output_meta": null,
+    "edit_plan": {
+      "mode": "advanced",
+      "source_in": 0.0,
+      "source_out": 26.688,
+      "output_duration": 26.688,
+      "confidence": "medium",
+      "actions": [
+        "technical_polish"
+      ],
+      "notes": [
+        "Detected 0 black ranges and 0 frozen ranges.",
+        "Only leading/trailing high-confidence waste is eligible for automatic trimming."
+      ]
+    },
+    "status": "planned",
+    "flags": []
+  },
+  {
+    "source": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_14.mp4",
+    "optimized": "",
+    "contact_sheet": "/Users/bytedance/Documents/trae_projects/Sound-Effect/runs/raw-video-optimization-dry-run/review/contact_sheets/video_14.jpg",
+    "source_meta": {
+      "path": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_14.mp4",
+      "duration": 71.766667,
+      "width": 1080,
+      "height": 1906,
+      "fps": 29.999999860659546,
+      "video_codec": "hevc",
+      "has_audio": true,
+      "audio_codec": "aac",
+      "size_bytes": 49968265
+    },
+    "output_meta": null,
+    "edit_plan": {
+      "mode": "advanced",
+      "source_in": 0.0,
+      "source_out": 71.766667,
+      "output_duration": 71.766667,
+      "confidence": "medium",
+      "actions": [
+        "technical_polish"
+      ],
+      "notes": [
+        "Detected 0 black ranges and 0 frozen ranges.",
+        "Only leading/trailing high-confidence waste is eligible for automatic trimming."
+      ]
+    },
+    "status": "planned",
+    "flags": []
+  },
+  {
+    "source": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_15.mp4",
+    "optimized": "",
+    "contact_sheet": "/Users/bytedance/Documents/trae_projects/Sound-Effect/runs/raw-video-optimization-dry-run/review/contact_sheets/video_15.jpg",
+    "source_meta": {
+      "path": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_15.mp4",
+      "duration": 18.633333,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "video_codec": "h264",
+      "has_audio": true,
+      "audio_codec": "aac",
+      "size_bytes": 32460824
+    },
+    "output_meta": null,
+    "edit_plan": {
+      "mode": "advanced",
+      "source_in": 0.0,
+      "source_out": 18.633333,
+      "output_duration": 18.633333,
+      "confidence": "medium",
+      "actions": [
+        "technical_polish"
+      ],
+      "notes": [
+        "Detected 0 black ranges and 2 frozen ranges.",
+        "Only leading/trailing high-confidence waste is eligible for automatic trimming."
+      ]
+    },
+    "status": "planned",
+    "flags": []
+  },
+  {
+    "source": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_16.mp4",
+    "optimized": "",
+    "contact_sheet": "/Users/bytedance/Documents/trae_projects/Sound-Effect/runs/raw-video-optimization-dry-run/review/contact_sheets/video_16.jpg",
+    "source_meta": {
+      "path": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_16.mp4",
+      "duration": 10.0,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "video_codec": "h264",
+      "has_audio": true,
+      "audio_codec": "aac",
+      "size_bytes": 11176417
+    },
+    "output_meta": null,
+    "edit_plan": {
+      "mode": "advanced",
+      "source_in": 0.0,
+      "source_out": 10.0,
+      "output_duration": 10.0,
+      "confidence": "medium",
+      "actions": [
+        "technical_polish"
+      ],
+      "notes": [
+        "Detected 0 black ranges and 0 frozen ranges.",
+        "Only leading/trailing high-confidence waste is eligible for automatic trimming."
+      ]
+    },
+    "status": "planned",
+    "flags": []
+  },
+  {
+    "source": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_17.mp4",
+    "optimized": "",
+    "contact_sheet": "/Users/bytedance/Documents/trae_projects/Sound-Effect/runs/raw-video-optimization-dry-run/review/contact_sheets/video_17.jpg",
+    "source_meta": {
+      "path": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_17.mp4",
+      "duration": 25.733333,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "video_codec": "h264",
+      "has_audio": true,
+      "audio_codec": "aac",
+      "size_bytes": 243190301
+    },
+    "output_meta": null,
+    "edit_plan": {
+      "mode": "advanced",
+      "source_in": 0.0,
+      "source_out": 25.733333,
+      "output_duration": 25.733333,
+      "confidence": "medium",
+      "actions": [
+        "technical_polish"
+      ],
+      "notes": [
+        "Detected 0 black ranges and 0 frozen ranges.",
+        "Only leading/trailing high-confidence waste is eligible for automatic trimming."
+      ]
+    },
+    "status": "planned",
+    "flags": []
+  },
+  {
+    "source": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_18.mp4",
+    "optimized": "",
+    "contact_sheet": "/Users/bytedance/Documents/trae_projects/Sound-Effect/runs/raw-video-optimization-dry-run/review/contact_sheets/video_18.jpg",
+    "source_meta": {
+      "path": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_18.mp4",
+      "duration": 70.819002,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "video_codec": "hevc",
+      "has_audio": true,
+      "audio_codec": "aac",
+      "size_bytes": 87654018
+    },
+    "output_meta": null,
+    "edit_plan": {
+      "mode": "advanced",
+      "source_in": 0.0,
+      "source_out": 70.819002,
+      "output_duration": 70.819002,
+      "confidence": "medium",
+      "actions": [
+        "technical_polish"
+      ],
+      "notes": [
+        "Detected 0 black ranges and 0 frozen ranges.",
+        "Only leading/trailing high-confidence waste is eligible for automatic trimming."
+      ]
+    },
+    "status": "planned",
+    "flags": []
+  },
+  {
+    "source": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_20.mp4",
+    "optimized": "",
+    "contact_sheet": "/Users/bytedance/Documents/trae_projects/Sound-Effect/runs/raw-video-optimization-dry-run/review/contact_sheets/video_20.jpg",
+    "source_meta": {
+      "path": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_20.mp4",
+      "duration": 22.0,
+      "width": 1242,
+      "height": 2208,
+      "fps": 25.0,
+      "video_codec": "h264",
+      "has_audio": true,
+      "audio_codec": "aac",
+      "size_bytes": 39511102
+    },
+    "output_meta": null,
+    "edit_plan": {
+      "mode": "advanced",
+      "source_in": 0.0,
+      "source_out": 22.0,
+      "output_duration": 22.0,
+      "confidence": "medium",
+      "actions": [
+        "technical_polish"
+      ],
+      "notes": [
+        "Detected 0 black ranges and 0 frozen ranges.",
+        "Only leading/trailing high-confidence waste is eligible for automatic trimming."
+      ]
+    },
+    "status": "planned",
+    "flags": []
+  },
+  {
+    "source": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_21.mp4",
+    "optimized": "",
+    "contact_sheet": "/Users/bytedance/Documents/trae_projects/Sound-Effect/runs/raw-video-optimization-dry-run/review/contact_sheets/video_21.jpg",
+    "source_meta": {
+      "path": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_21.mp4",
+      "duration": 22.392,
+      "width": 2160,
+      "height": 3840,
+      "fps": 24.0,
+      "video_codec": "h264",
+      "has_audio": true,
+      "audio_codec": "mp3",
+      "size_bytes": 108607430
+    },
+    "output_meta": null,
+    "edit_plan": {
+      "mode": "advanced",
+      "source_in": 0.0,
+      "source_out": 22.392,
+      "output_duration": 22.392,
+      "confidence": "medium",
+      "actions": [
+        "technical_polish"
+      ],
+      "notes": [
+        "Detected 0 black ranges and 0 frozen ranges.",
+        "Only leading/trailing high-confidence waste is eligible for automatic trimming."
+      ]
+    },
+    "status": "planned",
+    "flags": []
+  },
+  {
+    "source": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_target_tiktok.mp4",
+    "optimized": "",
+    "contact_sheet": "/Users/bytedance/Documents/trae_projects/Sound-Effect/runs/raw-video-optimization-dry-run/review/contact_sheets/video_target_tiktok.jpg",
+    "source_meta": {
+      "path": "/Users/bytedance/Documents/trae_projects/Sound-Effect/videos_raw/video_target_tiktok.mp4",
+      "duration": 30.15,
+      "width": 1080,
+      "height": 1920,
+      "fps": 32.0,
+      "video_codec": "h264",
+      "has_audio": true,
+      "audio_codec": "aac",
+      "size_bytes": 20126947
+    },
+    "output_meta": null,
+    "edit_plan": {
+      "mode": "advanced",
+      "source_in": 0.0,
+      "source_out": 30.15,
+      "output_duration": 30.15,
+      "confidence": "medium",
+      "actions": [
+        "technical_polish"
+      ],
+      "notes": [
+        "Detected 0 black ranges and 0 frozen ranges.",
+        "Only leading/trailing high-confidence waste is eligible for automatic trimming."
+      ]
+    },
+    "status": "planned",
+    "flags": []
+  }
+]

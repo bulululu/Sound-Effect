@@ -1,0 +1,166 @@
+{
+  "video": "videos_raw/video_17.mp4",
+  "fps": 30.0,
+  "total_frames": 772,
+  "duration_sec": 25.733,
+  "num_segments": 8,
+  "sum_segment_durations": 25.733,
+  "boundary_sources": {
+    "pyscenedetect": [
+      0.0,
+      3.833,
+      3.833,
+      4.633,
+      4.633,
+      6.167,
+      6.167,
+      9.767,
+      9.767,
+      10.8,
+      10.8,
+      14.333,
+      14.333,
+      18.833,
+      18.833,
+      20.867,
+      20.867,
+      24.8,
+      24.8,
+      25.733
+    ],
+    "pyscenedetect_secondary": [
+      0.0,
+      3.833,
+      3.833,
+      4.633,
+      4.633,
+      6.167,
+      6.167,
+      9.767,
+      9.767,
+      10.8,
+      10.8,
+      14.333,
+      14.333,
+      15.2,
+      15.2,
+      16.867,
+      16.867,
+      18.833,
+      18.833,
+      20.867,
+      20.867,
+      24.8,
+      24.8,
+      25.733
+    ],
+    "ffmpeg_scene": [
+      3.833,
+      4.633,
+      6.167,
+      9.767,
+      10.8,
+      14.333,
+      18.833,
+      20.867,
+      24.8
+    ],
+    "opencv_diff": [
+      3.833,
+      4.633,
+      6.167,
+      9.767,
+      10.8,
+      14.333,
+      18.833,
+      20.867,
+      24.8
+    ],
+    "transition_hint": []
+  },
+  "accepted_boundaries": [
+    0.0,
+    6.167,
+    9.767,
+    10.8,
+    14.333,
+    18.833,
+    20.867,
+    24.8,
+    25.733
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start_time": 0.0,
+      "end_time": 6.167,
+      "duration": 6.167,
+      "start_frame": 0,
+      "end_frame": 185,
+      "label": "visual_scene"
+    },
+    {
+      "id": 2,
+      "start_time": 6.167,
+      "end_time": 9.767,
+      "duration": 3.6,
+      "start_frame": 185,
+      "end_frame": 293,
+      "label": "visual_scene"
+    },
+    {
+      "id": 3,
+      "start_time": 9.767,
+      "end_time": 10.8,
+      "duration": 1.033,
+      "start_frame": 293,
+      "end_frame": 324,
+      "label": "visual_scene"
+    },
+    {
+      "id": 4,
+      "start_time": 10.8,
+      "end_time": 14.333,
+      "duration": 3.533,
+      "start_frame": 324,
+      "end_frame": 430,
+      "label": "visual_scene"
+    },
+    {
+      "id": 5,
+      "start_time": 14.333,
+      "end_time": 18.833,
+      "duration": 4.5,
+      "start_frame": 430,
+      "end_frame": 565,
+      "label": "visual_scene"
+    },
+    {
+      "id": 6,
+      "start_time": 18.833,
+      "end_time": 20.867,
+      "duration": 2.033,
+      "start_frame": 565,
+      "end_frame": 626,
+      "label": "visual_scene"
+    },
+    {
+      "id": 7,
+      "start_time": 20.867,
+      "end_time": 24.8,
+      "duration": 3.933,
+      "start_frame": 626,
+      "end_frame": 744,
+      "label": "visual_scene"
+    },
+    {
+      "id": 8,
+      "start_time": 24.8,
+      "end_time": 25.733,
+      "duration": 0.933,
+      "start_frame": 744,
+      "end_frame": 772,
+      "label": "visual_scene"
+    }
+  ]
+}

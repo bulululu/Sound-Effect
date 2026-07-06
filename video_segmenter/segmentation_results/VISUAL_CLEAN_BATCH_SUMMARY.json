@@ -1,0 +1,173 @@
+[
+  {
+    "video": "videos_raw/video_01.mp4",
+    "json": "video_segmenter/segmentation_results/video_01_visual_clean_segments.json",
+    "clips_dir": "video_segmenter/segmentation_results/video_01_visual_clean_clips",
+    "duration_sec": 8.545,
+    "num_segments": 1,
+    "sum_segment_durations": 8.545,
+    "num_clips": 1
+  },
+  {
+    "video": "videos_raw/video_02.mp4",
+    "json": "video_segmenter/segmentation_results/video_02_visual_clean_segments.json",
+    "clips_dir": "video_segmenter/segmentation_results/video_02_visual_clean_clips",
+    "duration_sec": 71.466,
+    "num_segments": 14,
+    "sum_segment_durations": 71.466,
+    "num_clips": 14
+  },
+  {
+    "video": "videos_raw/video_03.mp4",
+    "json": "video_segmenter/segmentation_results/video_03_visual_clean_segments.json",
+    "clips_dir": "video_segmenter/segmentation_results/video_03_visual_clean_clips",
+    "duration_sec": 19.613,
+    "num_segments": 8,
+    "sum_segment_durations": 19.613,
+    "num_clips": 8
+  },
+  {
+    "video": "videos_raw/video_04.mp4",
+    "json": "video_segmenter/segmentation_results/video_04_visual_clean_segments.json",
+    "clips_dir": "video_segmenter/segmentation_results/video_04_visual_clean_clips",
+    "duration_sec": 30.416,
+    "num_segments": 12,
+    "sum_segment_durations": 30.416,
+    "num_clips": 12
+  },
+  {
+    "video": "videos_raw/video_05.mp4",
+    "json": "video_segmenter/segmentation_results/video_05_visual_clean_segments.json",
+    "clips_dir": "video_segmenter/segmentation_results/video_05_visual_clean_clips",
+    "duration_sec": 34.087,
+    "num_segments": 13,
+    "sum_segment_durations": 34.087,
+    "num_clips": 13
+  },
+  {
+    "video": "videos_raw/video_06.mp4",
+    "json": "video_segmenter/segmentation_results/video_06_visual_clean_segments.json",
+    "clips_dir": "video_segmenter/segmentation_results/video_06_visual_clean_clips",
+    "duration_sec": 32.8,
+    "num_segments": 12,
+    "sum_segment_durations": 32.8,
+    "num_clips": 12
+  },
+  {
+    "video": "videos_raw/video_07.mp4",
+    "json": "video_segmenter/segmentation_results/video_07_visual_clean_segments.json",
+    "clips_dir": "video_segmenter/segmentation_results/video_07_visual_clean_clips",
+    "duration_sec": 48.09,
+    "num_segments": 39,
+    "sum_segment_durations": 48.09,
+    "num_clips": 39
+  },
+  {
+    "video": "videos_raw/video_08.mp4",
+    "json": "video_segmenter/segmentation_results/video_08_visual_clean_segments.json",
+    "clips_dir": "video_segmenter/segmentation_results/video_08_visual_clean_clips",
+    "duration_sec": 17.033,
+    "num_segments": 8,
+    "sum_segment_durations": 17.033,
+    "num_clips": 8
+  },
+  {
+    "video": "videos_raw/video_11.mp4",
+    "json": "video_segmenter/segmentation_results/video_11_visual_clean_segments.json",
+    "clips_dir": "video_segmenter/segmentation_results/video_11_visual_clean_clips",
+    "duration_sec": 9.533,
+    "num_segments": 1,
+    "sum_segment_durations": 9.533,
+    "num_clips": 1
+  },
+  {
+    "video": "videos_raw/video_12.mp4",
+    "json": "video_segmenter/segmentation_results/video_12_visual_clean_segments.json",
+    "clips_dir": "video_segmenter/segmentation_results/video_12_visual_clean_clips",
+    "duration_sec": 8.292,
+    "num_segments": 4,
+    "sum_segment_durations": 8.292,
+    "num_clips": 4
+  },
+  {
+    "video": "videos_raw/video_13.mp4",
+    "json": "video_segmenter/segmentation_results/video_13_visual_clean_segments.json",
+    "clips_dir": "video_segmenter/segmentation_results/video_13_visual_clean_clips",
+    "duration_sec": 26.688,
+    "num_segments": 4,
+    "sum_segment_durations": 26.688,
+    "num_clips": 4
+  },
+  {
+    "video": "videos_raw/video_14.mp4",
+    "json": "video_segmenter/segmentation_results/video_14_visual_clean_segments.json",
+    "clips_dir": "video_segmenter/segmentation_results/video_14_visual_clean_clips",
+    "duration_sec": 71.767,
+    "num_segments": 8,
+    "sum_segment_durations": 71.767,
+    "num_clips": 8
+  },
+  {
+    "video": "videos_raw/video_15.mp4",
+    "json": "video_segmenter/segmentation_results/video_15_visual_clean_segments.json",
+    "clips_dir": "video_segmenter/segmentation_results/video_15_visual_clean_clips",
+    "duration_sec": 18.633,
+    "num_segments": 15,
+    "sum_segment_durations": 18.633,
+    "num_clips": 15
+  },
+  {
+    "video": "videos_raw/video_16.mp4",
+    "json": "video_segmenter/segmentation_results/video_16_visual_clean_segments.json",
+    "clips_dir": "video_segmenter/segmentation_results/video_16_visual_clean_clips",
+    "duration_sec": 10.0,
+    "num_segments": 2,
+    "sum_segment_durations": 10.0,
+    "num_clips": 2
+  },
+  {
+    "video": "videos_raw/video_17.mp4",
+    "json": "video_segmenter/segmentation_results/video_17_visual_clean_segments.json",
+    "clips_dir": "video_segmenter/segmentation_results/video_17_visual_clean_clips",
+    "duration_sec": 25.733,
+    "num_segments": 8,
+    "sum_segment_durations": 25.733,
+    "num_clips": 8
+  },
+  {
+    "video": "videos_raw/video_18.mp4",
+    "json": "video_segmenter/segmentation_results/video_18_visual_clean_segments.json",
+    "clips_dir": "video_segmenter/segmentation_results/video_18_visual_clean_clips",
+    "duration_sec": 70.819,
+    "num_segments": 4,
+    "sum_segment_durations": 70.819,
+    "num_clips": 4
+  },
+  {
+    "video": "videos_raw/video_20.mp4",
+    "json": "video_segmenter/segmentation_results/video_20_visual_clean_segments.json",
+    "clips_dir": "video_segmenter/segmentation_results/video_20_visual_clean_clips",
+    "duration_sec": 22.0,
+    "num_segments": 17,
+    "sum_segment_durations": 22.0,
+    "num_clips": 17
+  },
+  {
+    "video": "videos_raw/video_21.mp4",
+    "json": "video_segmenter/segmentation_results/video_21_visual_clean_segments.json",
+    "clips_dir": "video_segmenter/segmentation_results/video_21_visual_clean_clips",
+    "duration_sec": 22.392,
+    "num_segments": 4,
+    "sum_segment_durations": 22.392,
+    "num_clips": 4
+  },
+  {
+    "video": "videos_raw/video_target_tiktok.mp4",
+    "json": "video_segmenter/segmentation_results/video_target_tiktok_visual_clean_segments.json",
+    "clips_dir": "video_segmenter/segmentation_results/video_target_tiktok_visual_clean_clips",
+    "duration_sec": 30.15,
+    "num_segments": 10,
+    "sum_segment_durations": 30.15,
+    "num_clips": 10
+  }
+]
